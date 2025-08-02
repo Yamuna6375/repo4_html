@@ -5,3 +5,7 @@
 <body>
 <h2>Ordered List</h2>
   <ol>
+   <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ol>
